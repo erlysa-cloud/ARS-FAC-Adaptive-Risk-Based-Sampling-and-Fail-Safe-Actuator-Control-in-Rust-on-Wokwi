@@ -1,0 +1,5 @@
+C:\Users\C0DM3PA#AR6\PEMKONETS\target\xtensa-esp32s3-espidf\debug\deps\futures_sink-192810932fb838f7.d: C:\Users\C0DM3PA#AR6\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-sink-0.3.32\src\lib.rs
+
+C:\Users\C0DM3PA#AR6\PEMKONETS\target\xtensa-esp32s3-espidf\debug\deps\libfutures_sink-192810932fb838f7.rmeta: C:\Users\C0DM3PA#AR6\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-sink-0.3.32\src\lib.rs
+
+C:\Users\C0DM3PA#AR6\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-sink-0.3.32\src\lib.rs:

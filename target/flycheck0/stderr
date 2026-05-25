@@ -1,0 +1,369 @@
+   6.907849700s  INFO prepare_target{force=false package_id=ars-fac v0.1.0 (C:\ars) target="ars-fac"}: cargo::core::compiler::fingerprint: fingerprint error for ars-fac v0.1.0 (C:\ars)/Check { test: false }/TargetInner { name: "ars-fac", doc: true, harness: false, ..: with_path("C:\\ars\\src\\main.rs", Edition2021) }
+   6.908467500s  INFO prepare_target{force=false package_id=ars-fac v0.1.0 (C:\ars) target="ars-fac"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\ars\target\xtensa-esp32s3-espidf\debug\.fingerprint\ars-fac-77f3368282bf68fa\bin-ars-fac`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_odb_object_data
+  18: git_filter_source_repo
+  19: git_midx_writer_new
+  20: BaseThreadInitThunk
+  21: RtlUserThreadStart
+   6.986856100s  INFO prepare_target{force=false package_id=ars-fac v0.1.0 (C:\ars) target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for ars-fac v0.1.0 (C:\ars)/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\ars\\build.rs", Edition2021) }
+   6.986895800s  INFO prepare_target{force=false package_id=ars-fac v0.1.0 (C:\ars) target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\ars\target\xtensa-esp32s3-espidf\debug\.fingerprint\ars-fac-f9654fc9be9f6ab6\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_path
+  13: git_filter_source_path
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: <unknown>
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_odb_object_data
+  21: git_filter_source_repo
+  22: git_midx_writer_new
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   8.215238900s  INFO prepare_target{force=false package_id=esp-idf-svc v0.49.1 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for esp-idf-svc v0.49.1/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\C0DM3PA#AR6\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\esp-idf-svc-0.49.1\\build.rs", Edition2021) }
+   8.215304300s  INFO prepare_target{force=false package_id=esp-idf-svc v0.49.1 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\ars\target\xtensa-esp32s3-espidf\debug\.fingerprint\esp-idf-svc-e46237beac51d570\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_path
+  12: git_filter_source_path
+  13: git_filter_source_path
+  14: git_filter_source_path
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: <unknown>
+  19: git_filter_source_repo
+  20: git_filter_source_repo
+  21: git_odb_object_data
+  22: git_filter_source_repo
+  23: git_midx_writer_new
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   8.217325800s  INFO prepare_target{force=false package_id=esp-idf-hal v0.44.1 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for esp-idf-hal v0.44.1/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\C0DM3PA#AR6\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\esp-idf-hal-0.44.1\\build.rs", Edition2021) }
+   8.217361000s  INFO prepare_target{force=false package_id=esp-idf-hal v0.44.1 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\ars\target\xtensa-esp32s3-espidf\debug\.fingerprint\esp-idf-hal-1ac9f64ae5ba2fab\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_path
+  13: git_filter_source_path
+  14: git_filter_source_path
+  15: git_filter_source_path
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: <unknown>
+  20: git_filter_source_repo
+  21: git_filter_source_repo
+  22: git_odb_object_data
+  23: git_filter_source_repo
+  24: git_midx_writer_new
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   8.230725500s  INFO prepare_target{force=false package_id=esp-idf-sys v0.35.0 target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for esp-idf-sys v0.35.0/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\C0DM3PA#AR6\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\esp-idf-sys-0.35.0\\build\\build.rs", Edition2021) }
+   8.230773000s  INFO prepare_target{force=false package_id=esp-idf-sys v0.35.0 target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\ars\target\xtensa-esp32s3-espidf\debug\.fingerprint\esp-idf-sys-696b78856edaeaf3\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_path
+  14: git_filter_source_path
+  15: git_filter_source_path
+  16: git_filter_source_path
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: <unknown>
+  21: git_filter_source_repo
+  22: git_filter_source_repo
+  23: git_odb_object_data
+  24: git_filter_source_repo
+  25: git_midx_writer_new
+  26: BaseThreadInitThunk
+  27: RtlUserThreadStart
+   8.335142600s  INFO prepare_target{force=false package_id=esp-idf-svc v0.49.1 target="esp_idf_svc"}: cargo::core::compiler::fingerprint: fingerprint error for esp-idf-svc v0.49.1/Check { test: false }/TargetInner { harness: false, ..: lib_target("esp_idf_svc", ["lib"], "C:\\Users\\C0DM3PA#AR6\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\esp-idf-svc-0.49.1\\src\\lib.rs", Edition2021) }
+   8.335562800s  INFO prepare_target{force=false package_id=esp-idf-svc v0.49.1 target="esp_idf_svc"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\ars\target\xtensa-esp32s3-espidf\debug\.fingerprint\esp-idf-svc-0e9ec8e195978897\lib-esp_idf_svc`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: <unknown>
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_odb_object_data
+  19: git_filter_source_repo
+  20: git_midx_writer_new
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   8.955184200s  INFO prepare_target{force=false package_id=esp-idf-hal v0.44.1 target="esp_idf_hal"}: cargo::core::compiler::fingerprint: fingerprint error for esp-idf-hal v0.44.1/Check { test: false }/TargetInner { harness: false, ..: lib_target("esp_idf_hal", ["lib"], "C:\\Users\\C0DM3PA#AR6\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\esp-idf-hal-0.44.1\\src\\lib.rs", Edition2021) }
+   8.955237400s  INFO prepare_target{force=false package_id=esp-idf-hal v0.44.1 target="esp_idf_hal"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\ars\target\xtensa-esp32s3-espidf\debug\.fingerprint\esp-idf-hal-527c2ca28e03af1e\lib-esp_idf_hal`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_path
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: <unknown>
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_odb_object_data
+  20: git_filter_source_repo
+  21: git_midx_writer_new
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   9.138713200s  INFO prepare_target{force=false package_id=esp-idf-sys v0.35.0 target="esp_idf_sys"}: cargo::core::compiler::fingerprint: fingerprint error for esp-idf-sys v0.35.0/Check { test: false }/TargetInner { ..: lib_target("esp_idf_sys", ["lib"], "C:\\Users\\C0DM3PA#AR6\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\esp-idf-sys-0.35.0\\src\\lib.rs", Edition2021) }
+   9.138777600s  INFO prepare_target{force=false package_id=esp-idf-sys v0.35.0 target="esp_idf_sys"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\ars\target\xtensa-esp32s3-espidf\debug\.fingerprint\esp-idf-sys-4fcc825adc057927\lib-esp_idf_sys`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_path
+  11: git_filter_source_path
+  12: git_filter_source_path
+  13: git_filter_source_path
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: <unknown>
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_odb_object_data
+  21: git_filter_source_repo
+  22: git_midx_writer_new
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   9.362517300s  INFO prepare_target{force=false package_id=ars-fac v0.1.0 (C:\ars) target="ars-fac"}: cargo::core::compiler::fingerprint: fingerprint error for ars-fac v0.1.0 (C:\ars)/Check { test: true }/TargetInner { name: "ars-fac", doc: true, harness: false, ..: with_path("C:\\ars\\src\\main.rs", Edition2021) }
+   9.362557600s  INFO prepare_target{force=false package_id=ars-fac v0.1.0 (C:\ars) target="ars-fac"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\ars\target\xtensa-esp32s3-espidf\debug\.fingerprint\ars-fac-45e775ee58444b26\test-bin-ars-fac`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_filter_source_path
+   6: git_filter_source_repo
+   7: git_filter_source_path
+   8: git_filter_source_path
+   9: git_filter_source_path
+  10: git_filter_source_path
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: <unknown>
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_odb_object_data
+  18: git_filter_source_repo
+  19: git_midx_writer_new
+  20: BaseThreadInitThunk
+  21: RtlUserThreadStart
+   Compiling esp-idf-sys v0.35.0
+error: failed to run custom build command for `esp-idf-sys v0.35.0`
+
+Caused by:
+  process didn't exit successfully: `C:\ars\target\debug\build\esp-idf-sys-78b87b0187ecfaf1\build-script-build` (exit code: 1)
+  --- stdout
+  cargo:rerun-if-env-changed=ESP_IDF_TOOLS_INSTALL_DIR
+  cargo:rerun-if-env-changed=ESP_IDF_SDKCONFIG
+  cargo:rerun-if-env-changed=ESP_IDF_SDKCONFIG_DEFAULTS
+  cargo:rerun-if-env-changed=MCU
+  cargo:rerun-if-env-changed=ESP_IDF_SYS_ROOT_CRATE
+  cargo:rerun-if-env-changed=ESP_IDF_VERSION
+  cargo:rerun-if-env-changed=ESP_IDF_REPOSITORY
+  cargo:rerun-if-env-changed=ESP_IDF_CMAKE_GENERATOR
+  cargo:rerun-if-env-changed=IDF_PATH
+  cargo:rerun-if-env-changed=EXTRA-COMPONENTS
+  cargo:rerun-if-env-changed=ESP_IDF_COMPONENTS
+  cargo:rerun-if-env-changed=ESP_IDF_COMPONENT_MANAGER
+
+  --- stderr
+  Build configuration: BuildConfig {
+      esp_idf_tools_install_dir: None,
+      esp_idf_sdkconfig: None,
+      esp_idf_sdkconfig_defaults: None,
+      mcu: Some(
+          "esp32s3",
+      ),
+      native: NativeConfig {
+          esp_idf_version: Some(
+              Tag(
+                  "v5.2.1",
+              ),
+          ),
+          esp_idf_repository: None,
+          esp_idf_cmake_generator: None,
+          idf_path: None,
+          extra_components: [],
+          esp_idf_components: None,
+          esp_idf_component_manager: None,
+      },
+      esp_idf_sys_root_crate: None,
+  }
+  Using managed esp-idf repository: RemoteSdk { repo_url: None, git_ref: Tag("v5.2.1") }
+  Error: Could not install esp-idf
+
+  Caused by:
+      0: could not determine esp-idf version from 'C:\ars\.embuild\espressif\esp-idf\v5.2.1\tools\cmake\version.cmake'
+      1: The system cannot find the path specified. (os error 3)
+
+  Stack backtrace:
+     0: <std::fs::File>::set_times
+     1: <std::backtrace::Backtrace>::capture
+     2: anyhow::context::ext::impl$0::ext_context<std::io::error::Error,anyhow::Error>
+               at C:\Users\C0DM3PA#AR6\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anyhow-1.0.102\src\backtrace.rs:10
+     3: anyhow::context::impl$0::with_context<alloc::string::String,std::io::error::Error,anyhow::Error,embuild::espidf::impl$3::try_from::closure_env$0>
+               at C:\Users\C0DM3PA#AR6\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anyhow-1.0.102\src\context.rs:65
+     4: embuild::espidf::EspIdfVersion::try_from
+               at C:\Users\C0DM3PA#AR6\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embuild-0.32.0\src\espidf.rs:444
+     5: embuild::espidf::Installer::install
+               at C:\Users\C0DM3PA#AR6\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embuild-0.32.0\src\espidf.rs:598
+     6: build_script_build::native::cargo_driver::build::closure$3
+               at .\build\native\cargo_driver.rs:166
+     7: build_script_build::native::cargo_driver::build
+               at .\build\native\cargo_driver.rs:210
+     8: build_script_build::native::build
+               at .\build\native.rs:17
+     9: build_script_build::main
+               at .\build\build.rs:51
+    10: core::ops::function::FnOnce::call_once<enum2$<core::result::Result<tuple$<>,anyhow::Error> > (*)(),tuple$<> >
+               at C:\Users\C0DM3PA#AR6\.rustup\toolchains\esp\lib\rustlib\src\rust\library\core\src\ops\function.rs:250
+    11: std::sys::backtrace::__rust_begin_short_backtrace<enum2$<core::result::Result<tuple$<>,anyhow::Error> > (*)(),enum2$<core::result::Result<tuple$<>,anyhow::Error> > >
+               at C:\Users\C0DM3PA#AR6\.rustup\toolchains\esp\lib\rustlib\src\rust\library\std\src\sys\backtrace.rs:166
+    12: std::rt::lang_start::closure$0<enum2$<core::result::Result<tuple$<>,anyhow::Error> > >
+               at C:\Users\C0DM3PA#AR6\.rustup\toolchains\esp\lib\rustlib\src\rust\library\std\src\rt.rs:206
+    13: std::rt::lang_start_internal
+    14: std::rt::lang_start<enum2$<core::result::Result<tuple$<>,anyhow::Error> > >
+               at C:\Users\C0DM3PA#AR6\.rustup\toolchains\esp\lib\rustlib\src\rust\library\std\src\rt.rs:205
+    15: main
+    16: invoke_main
+               at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:78
+    17: __scrt_common_main_seh
+               at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+    18: BaseThreadInitThunk
+    19: RtlUserThreadStart
